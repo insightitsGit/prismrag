@@ -14,6 +14,9 @@ pip install "prismrag-patch[graph]"
 
 ---
 
+
+**Keywords:** taxonomy-grounded RAG, PrismRAG, category dual vectors, Graph RAG replacement library, mapping-first retrieval, prismrag-patch
+
 ## What is this?
 
 PrismRAG is a Python library that makes retrieval follow **your taxonomy** (categories + word→category rules).
@@ -207,3 +210,13 @@ PrismRAG intentionally:
 Apache-2.0 — [prismrag_patch/LICENSE](prismrag_patch/LICENSE)
 
 Maintained by [Insight IT Solutions](https://www.insightits.com) · GitHub [insightitsGit/prismrag](https://github.com/insightitsGit/prismrag)
+
+---
+
+## Links
+
+- Author: **Amin Parva** ([insightits.info@gmail.com](mailto:insightits.info@gmail.com))
+- Company: [https://www.insightits.com](https://www.insightits.com)
+- GitHub: https://github.com/insightitsGit/prismrag
+- PyPI: https://pypi.org/project/prismrag-patch/
+- Product page: https://www.insightits.com/products/prismrag.html
